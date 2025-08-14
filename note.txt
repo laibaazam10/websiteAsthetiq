@@ -1,0 +1,32 @@
+purple color code
+401283
+
+black color code
+rgb(35, 37, 44)
+
+  background-image: linear-gradient(150deg, #33334e, #4C2A59, #9E4B8A);
+
+checkout
+security
+fast delivery
+customer support
+money back guarantee
+
+
+<a href="view-product.php?product_id=<?= $product['id']; ?>" class="btn text-white btn-vp mx-5 mb-4">View Product</a>
+
+<?php
+        include "./includes/db.php";
+        $result = $conn->query("SELECT * FROM products");
+        while ($row = $result->fetch_assoc()) {
+          echo '<div class="col-md-4 mb-4 product-item" data-category="' . $row['category'] . '">';
+          echo '  <div class="card product-card">';
+          echo '    <img src="' . $row['image'] . '" class="card-img-top" alt="Product">';
+          echo '    <div class="card-body">';
+          echo '      <h5 class="card-title">' . $row['description'] . '</h5>';
+          echo '      <p class="card-text d-none">Category: ' . ucfirst($row['category']) . '</p>';
+          echo '    </div>';
+          echo '  </div>';
+          echo '</div>';
+        }
+        ?>

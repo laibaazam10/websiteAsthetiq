@@ -1,0 +1,295 @@
+* {
+  box-sizing: border-box;
+  font-family: "Sen", sans-serif !important;
+  font-optical-sizing: auto !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+}
+
+.asthetiq-logo {
+  height: 3.5rem;
+}
+
+.navbar {
+  background-color: white !important;
+}
+
+/* Home Page CSS */
+
+.carousel-item {
+  background-image: linear-gradient(150deg, #33334e, #4c2a59, #9e4b8a);
+}
+
+.headline {
+  background-color: #14151a;
+}
+
+.new-tag,
+.btn-explore,
+.btn-login {
+  background-color: #4c2a59 !important;
+}
+
+.btn-explore:hover {
+  background-color: #25262b !important;
+}
+
+.btn-vp,
+.btn-atc {
+  background-color: #4c2a59 !important;
+  transition: 1s ease;
+}
+
+.btn-atc:hover {
+  background-color: #14151a !important;
+}
+
+.product-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: all 0.5s ease-out;
+  /* box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); */
+  /* .product-card{ */
+  box-shadow: 0 4px 8px 0 #401e726d, 0 6px 20px 0 #401e7270 !important;
+}
+
+.product-card img {
+  height: 240px; /* Adjust based on layout */
+  object-fit: contain;
+  width: 100%;
+}
+
+.product-card:hover .card-img-top {
+  opacity: 65%;
+}
+
+.product-card:hover .btn-vp {
+  background-color: #14151a !important;
+}
+
+.links {
+  letter-spacing: 0.5px;
+  padding: 0 10px;
+}
+.links::after {
+  content: "";
+  position: absolute;
+  background-image: linear-gradient(150deg, #27273d, #4c2a59, #9e4b8a);
+  height: 2px;
+  width: 0px;
+  left: 0;
+  bottom: 1px;
+  transition: 0.5s;
+}
+
+.links:hover::after {
+  width: 100%;
+}
+
+.product-card:hover {
+  background-image: linear-gradient(150deg, #27273d7f, #4c2a5983, #9e4b8b81);
+  transition: all 0.5s ease;
+  transform: scale(1.04);
+}
+
+.product-card:hover .card-img-top {
+  opacity: 65%;
+}
+
+.customer-support {
+  background-color: #25262b !important;
+}
+
+.user-view-product {
+  /* background-color: #9E4B8A !important; */
+  border: 2px solid rgba(106, 86, 86, 0.352);
+}
+
+.customer-service {
+  background-color: transparent !important;
+  transition: all 1s ease;
+}
+
+.customer-service:hover {
+  transform: scale(1.1);
+}
+
+.go-top-btn {
+  /* border-radius: 50px; */
+  position: fixed;
+  width: 45px;
+  height: 45px;
+  background-color: #4c2a59 !important;
+  bottom: 10px;
+  right: 40px;
+  display: none;
+}
+
+.go-top-btn:hover {
+  background-color: #25262b !important;
+  transform: scale(1.1);
+}
+
+/* Contact Page CSS */
+
+.con-icons {
+  margin-left: 20px;
+}
+
+.contact-div {
+  background-image: linear-gradient(150deg, #33334e, #4c2a59, #9e4b8a);
+}
+
+.con-form-control:focus {
+  box-shadow: none !important;
+}
+
+.con-links:hover {
+  transform: scale(1.2);
+}
+
+.anim-cards {
+  transition: all 0.5s linear !important;
+  animation: appear linear !important;
+  animation-timeline: view() !important;
+  animation-range: entry 0% cover 40% !important;
+}
+
+.product-card {
+  animation-delay: 0.5s;
+  animation: appear linear;
+  animation-timeline: view();
+  animation-range: entry 0% cover 30%;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    scale: 0.4;
+  }
+  to {
+    opacity: 1;
+    scale: 1;
+  }
+}
+
+.map {
+  height: 400px !important;
+}
+
+.map-div {
+  margin-left: 50px;
+}
+
+.brand-logo {
+  height: 50px;
+  width: 180px;
+}
+
+.hr-div {
+  background-color: #ffffff !important;
+}
+
+.newsletter-div {
+  background-color: #4c2a59 !important;
+}
+
+.btn-join {
+  margin-left: 100px;
+}
+
+.main-footer {
+  background-color: #14151a;
+}
+
+.white-logo {
+  margin-top: 40px !important;
+}
+
+/* .white-links {
+  margin-top: 20px !important;
+} */
+
+.footer-icons {
+  padding-left: 150px;
+}
+
+.filter-btn {
+  accent-color: #69325c;
+}
+
+.about-hero {
+  background-image: linear-gradient(150deg, #33334e, #4c2a59, #9e4b8a);
+}
+
+.fixed-feedback-box {
+  
+  position: fixed;
+  bottom: 60px;
+  width: 45px;
+  height: 45px;
+  right: 42px;
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  z-index: 9999;
+}
+
+#feedbackBtn {
+  background-color: #4c2a59 !important;
+  border-radius: 50%;
+  padding: 12px;
+  cursor: pointer;
+  transition: transform 0.5s ease;
+}
+
+#feedbackBtn:hover {
+  transform: scale(1.1);
+}
+
+.message-input {
+  width: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: all 0.9s ease;
+}
+
+.message-input.show {
+  width: 280px;
+  opacity: 1;
+}
+
+.message-input textarea {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  resize: none;
+}
+
+.submit-btn {
+  background-color: #4c2a59 !important;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 30px;
+  cursor: pointer;
+  margin-top: 6px;
+  transition: all 0.9s ease;
+}
+
+.submit-btn:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+}
+.color {
+  background: linear-gradient(150deg, #27273d, #4c2a59, #9e4b8a);
+}
+
+.feedback-header {
+  background-color: #4c2a59 !important;
+}
